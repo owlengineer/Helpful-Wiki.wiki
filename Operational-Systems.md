@@ -1,10 +1,11 @@
 ## Ubuntu
+#### Install
 
 1. Create flash with Rufus soft
 2. Create "/", swap && EFI partition system SDA, select last as boot manager
 3. Install
 
-#### TS
+#### Troubleshooting
 
 1. Лагает при запуске, вылетает на черный экран при попытке зайти "FECS falcon already acquired by gr!"
 
