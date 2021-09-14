@@ -36,3 +36,17 @@ sudo reboot
 ```
 
 3. Микро не работает при включенных наушниках 
+```
+14
+
+sudo apt install alsa-tools-gui
+
+hdajackretask
+Select the appropriate sound card up top in Select a codec:
+
+Then make the Black Mic (headphone jack) override Not connected
+
+Lower right corner, select Install boot override
+
+
+```
