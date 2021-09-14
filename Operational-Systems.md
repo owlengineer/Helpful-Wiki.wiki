@@ -34,3 +34,5 @@ sudo update-grub
 Then reboot your computer.
 sudo reboot
 ```
+
+3. Микро не работает при включенных наушниках 
